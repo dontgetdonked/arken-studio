@@ -8,7 +8,6 @@ const ITEMS = [
   { id: "barber", name: "Monarch Barbershop", emoji: "💈", gradient: "linear-gradient(135deg, #0f0f0f, #1a1a2e, #0f3460)" },
   { id: "bistro", name: "Bistro Lumina", emoji: "🍽️", gradient: "linear-gradient(135deg, #0a0a0a, #1a0a1a, #4a1a3a)" },
   { id: "dental", name: "DentaCare Clinic", emoji: "🏥", gradient: "linear-gradient(135deg, #0a0f0a, #0a1f0a, #1a3a1a)" },
-  { id: "flowdesk", name: "FlowDesk CRM", emoji: "🤖", gradient: "linear-gradient(135deg, #0a0a12, #141430, #2a1a4a)" },
 ];
 
 function cardEnter(e) {

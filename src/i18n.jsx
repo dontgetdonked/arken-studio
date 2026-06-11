@@ -11,7 +11,7 @@ const DICT = {
       badge: "Disponibili pentru proiecte noi",
       title: "Construim prezența ta digitală",
       subtitle:
-        "Site-uri, magazine online, aplicații web și automatizări AI livrate la cheie. Design unic, rezultat real pentru businessul tău.",
+        "Site-uri, magazine online și aplicații web livrate la cheie. Design unic, rezultat real pentru businessul tău.",
       ctaPrimary: "Începe un proiect",
       ctaSecondary: "Vezi proiecte",
     },
@@ -68,7 +68,6 @@ const DICT = {
         barber: { tag: "Salon · Rezervări", desc: "Site cu programări online și galerie — clienții rezervă în câteva secunde." },
         bistro: { tag: "HoReCa · E-commerce", desc: "Meniu digital și comenzi online livrate la cheie, gata de scalare." },
         dental: { tag: "Medical · Rezervări", desc: "Platformă de programări pentru pacienți cu confirmare automată." },
-        flowdesk: { tag: "AI · Automatizări", desc: "Bot Telegram care califică lead-uri și le trimite direct în CRM, 24/7." },
       },
     },
     cta: {
@@ -80,7 +79,7 @@ const DICT = {
       heading: "Hai să construim ceva împreună",
       text: "Suntem la un mesaj distanță. Spune-ne despre proiectul tău și îți trimitem o ofertă în 24h.",
     },
-    footer: { rights: "© 2025 Arken Studio · Chișinău, Moldova" },
+    footer: { rights: "© 2026 Arken Studio · Chișinău, Moldova" },
   },
 
   en: {
@@ -89,7 +88,7 @@ const DICT = {
       badge: "Available for new projects",
       title: "We build your digital presence",
       subtitle:
-        "Websites, online stores, web apps and AI automations delivered turnkey. Unique design, real results for your business.",
+        "Websites, online stores and web apps delivered turnkey. Unique design, real results for your business.",
       ctaPrimary: "Start a project",
       ctaSecondary: "See projects",
     },
@@ -146,7 +145,6 @@ const DICT = {
         barber: { tag: "Salon · Booking", desc: "Site with online booking and gallery — clients book in seconds." },
         bistro: { tag: "HoReCa · E-commerce", desc: "Digital menu and online orders delivered turnkey, ready to scale." },
         dental: { tag: "Medical · Booking", desc: "Patient booking platform with automatic confirmation." },
-        flowdesk: { tag: "AI · Automation", desc: "Telegram bot that qualifies leads and sends them straight to the CRM, 24/7." },
       },
     },
     cta: {
@@ -158,7 +156,7 @@ const DICT = {
       heading: "Let's build something together",
       text: "We're one message away. Tell us about your project and we'll send a quote within 24h.",
     },
-    footer: { rights: "© 2025 Arken Studio · Chișinău, Moldova" },
+    footer: { rights: "© 2026 Arken Studio · Chișinău, Moldova" },
   },
 
   ru: {
@@ -167,7 +165,7 @@ const DICT = {
       badge: "Открыты для новых проектов",
       title: "Создаём ваше цифровое присутствие",
       subtitle:
-        "Сайты, интернет-магазины, веб-приложения и AI-автоматизации под ключ. Уникальный дизайн и реальный результат для вашего бизнеса.",
+        "Сайты, интернет-магазины и веб-приложения под ключ. Уникальный дизайн и реальный результат для вашего бизнеса.",
       ctaPrimary: "Начать проект",
       ctaSecondary: "Смотреть проекты",
     },
@@ -224,7 +222,6 @@ const DICT = {
         barber: { tag: "Салон · Запись", desc: "Сайт с онлайн-записью и галереей — клиенты записываются за секунды." },
         bistro: { tag: "HoReCa · E-commerce", desc: "Цифровое меню и онлайн-заказы под ключ, готово к росту." },
         dental: { tag: "Медицина · Запись", desc: "Платформа записи пациентов с автоматическим подтверждением." },
-        flowdesk: { tag: "AI · Автоматизация", desc: "Telegram-бот, который квалифицирует лиды и отправляет их прямо в CRM, 24/7." },
       },
     },
     cta: {
@@ -236,7 +233,7 @@ const DICT = {
       heading: "Давайте создадим что-то вместе",
       text: "Мы на расстоянии одного сообщения. Расскажите о проекте — пришлём предложение за 24 часа.",
     },
-    footer: { rights: "© 2025 Arken Studio · Кишинёв, Молдова" },
+    footer: { rights: "© 2026 Arken Studio · Кишинёв, Молдова" },
   },
 };
 
